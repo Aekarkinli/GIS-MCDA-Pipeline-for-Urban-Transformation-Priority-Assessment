@@ -1,0 +1,11 @@
+Metric,Value
+Alternatives,54
+Retained sub-criteria,284
+Maximum possible PCA rank,53
+Mean absolute pairwise correlation,0.5641
+Median absolute pairwise correlation,0.5783
+Pairs with |r| > 0.90,9366
+Pairs with |r| > 0.95,6547
+Components for 80% variance,2
+Components for 90% variance,3
+Effective dimensionality,2.35

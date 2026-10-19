@@ -1,0 +1,13 @@
+Criterion A,Group A,Criterion B,Group B,|r|,Interpretation
+Accessibility 169: urban-function proximity indicator,Accessibility,Accessibility 200: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy
+Accessibility 156: urban-function proximity indicator,Accessibility,Accessibility 159: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy
+Accessibility 156: urban-function proximity indicator,Accessibility,Accessibility 158: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy
+Accessibility 159: urban-function proximity indicator,Accessibility,Accessibility 176: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy
+Transportation 7: transport or network indicator,Transportation,Transportation 20: transport or network indicator,Transportation,1.0000,Within-group redundancy
+Accessibility 157: urban-function proximity indicator,Accessibility,Accessibility 179: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy
+Accessibility 156: urban-function proximity indicator,Accessibility,Accessibility 169: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy
+Accessibility 157: urban-function proximity indicator,Accessibility,Accessibility 203: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy
+Accessibility 157: urban-function proximity indicator,Accessibility,Accessibility 202: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy
+Accessibility 157: urban-function proximity indicator,Accessibility,Accessibility 201: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy
+Accessibility 157: urban-function proximity indicator,Accessibility,Accessibility 200: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy
+Accessibility 174: urban-function proximity indicator,Accessibility,Accessibility 203: urban-function proximity indicator,Accessibility,1.0000,Within-group redundancy

@@ -1,0 +1,20 @@
+\begin{table}[H]
+\caption{Optimization diagnostics for the consensus pairwise comparison matrix.}
+\label{tab:optimization}
+\centering
+\footnotesize
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Metric & AHP & ABC & MDE \\
+\midrule
+Robust L1 error, minimum & 0.282451 & 0.266800 & 0.266761 \\
+Robust L1 error, mean & 0.282451 & 0.267171 & 0.268328 \\
+Runtime per run, mean seconds & 0.006 & 0.692 & 0.899 \\
+Spearman weight correlation, mean & 1.000 & 0.9801 & 0.9809 \\
+ABC-MDE Mann-Whitney p &  & U=148.0 & p=8.29e-06 \\
+Effect size &  & CLES=0.836 & d=-1.172 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

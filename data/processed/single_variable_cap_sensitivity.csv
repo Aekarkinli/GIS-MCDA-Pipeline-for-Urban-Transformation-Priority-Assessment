@@ -1,0 +1,4 @@
+Scenario,Socio-demographic weight,Unit 10 rank,Spearman vs screened AHP,Kendall vs screened AHP,Mean rank shift,Max rank shift,Top-5 overlap,Top-10 overlap,Top-10 units
+10x equal-subcriterion cap,0.0352,49,0.6743,0.5667,9.22,40,4,5,"20, 21, 6, 24, 22, 1, 2, 51, 23, 29"
+5x equal-subcriterion cap,0.0176,50,0.5113,0.4144,11.96,41,2,4,"24, 20, 1, 2, 21, 29, 6, 25, 51, 22"
+2x equal-subcriterion cap,0.0070,51,0.4085,0.3333,13.59,42,1,4,"24, 20, 1, 2, 29, 25, 21, 51, 6, 22"

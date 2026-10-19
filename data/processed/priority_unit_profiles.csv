@@ -1,0 +1,16 @@
+Unit,AHP rank,AHP score,Empirical range,Top-10 frequency,Top evidence profiles,Priority class,Transportation,Accessibility,Physical,Environmental,Economic,Socio-demographic,Geological,Geomorphology,Energy,Climatic
+20,1,0.820995,1-1,1.00,"Transportation (0.58), Accessibility (0.59), Physical (0.60)",Structurally supported core,0.5751,0.5934,0.5965,0.5449,0.6405,0.6006,0.9055,0.5000,0.9959,0.5246
+21,2,0.816625,2-2,1.00,"Transportation (0.58), Accessibility (0.59), Physical (0.57)",Structurally supported core,0.5751,0.5934,0.5727,0.5449,0.6017,0.6006,0.9055,0.5000,0.9959,0.5246
+6,3,0.815382,3-3,1.00,"Physical (0.65), Transportation (0.52), Environmental (0.68)",Structurally supported core,0.5159,0.4527,0.6472,0.6775,0.6704,0.6006,0.9667,0.2093,0.9959,0.7284
+22,4,0.811538,4-4,1.00,"Transportation (0.58), Accessibility (0.59), Physical (0.54)",Structurally supported core,0.5751,0.5934,0.5423,0.5449,0.5736,0.6006,0.9055,0.5000,0.9959,0.5246
+23,5,0.808724,5-5,1.00,"Transportation (0.58), Accessibility (0.59), Physical (0.52)",Weight-stable / structure-sensitive,0.5751,0.5934,0.5185,0.5449,0.5736,0.6006,0.9055,0.5000,0.9959,0.5246
+7,6,0.805179,6-7,1.00,"Transportation (0.52), Physical (0.61), Environmental (0.68)",Weight-stable / structure-sensitive,0.5159,0.4527,0.6143,0.6775,0.5883,0.6006,0.9667,0.2093,0.9959,0.7284
+36,7,0.803096,7-9,1.00,"Transportation (0.45), Environmental (0.65), Accessibility (0.44)",Weight-stable / structure-sensitive,0.4452,0.4402,0.4390,0.6479,0.6017,0.6006,0.2379,0.9167,0.9890,0.2291
+8,8,0.802824,7-8,1.00,"Transportation (0.52), Physical (0.61), Environmental (0.68)",Weight-stable / structure-sensitive,0.5159,0.4527,0.6102,0.6775,0.5689,0.6006,0.9667,0.2093,0.9959,0.7284
+10,9,0.800506,6-10,1.00,"Transportation (0.53), Physical (0.65), Socio-demographic (1.00)",Weight-stable / structure-sensitive,0.5286,0.4679,0.6456,0.3989,0.7177,1.0000,0.9269,0.9167,0.9862,0.7347
+9,10,0.800204,9-10,1.00,"Transportation (0.52), Physical (0.59), Environmental (0.68)",Weight-stable / structure-sensitive,0.5159,0.4527,0.5864,0.6775,0.5689,0.6006,0.9667,0.2093,0.9959,0.7284
+37,11,0.795152,11-11,0.00,"Transportation (0.45), Environmental (0.65), Accessibility (0.44)",Intermediate,0.4452,0.4402,0.4020,0.6479,0.5455,0.6006,0.2379,0.9167,0.9890,0.2291
+38,12,0.792612,12-12,0.00,"Transportation (0.45), Environmental (0.65), Accessibility (0.44)",Intermediate,0.4452,0.4402,0.3782,0.6479,0.5455,0.6006,0.2379,0.9167,0.9890,0.2291
+30,13,0.776150,13-21,0.00,"Transportation (0.51), Physical (0.60), Socio-demographic (1.00)",Model-sensitive middle,0.5069,0.5061,0.6010,0.3825,0.5358,1.0000,0.0000,0.5000,0.9959,0.5091
+24,14,0.771864,13-14,0.00,"Transportation (0.56), Accessibility (0.63), Physical (0.53)",Model-sensitive middle,0.5566,0.6325,0.5322,0.5138,0.5034,0.4004,0.5717,0.5000,0.9573,0.5335
+51,15,0.770103,14-15,0.00,"Environmental (0.74), Transportation (0.44), Physical (0.56)",Model-sensitive middle,0.4447,0.4108,0.5550,0.7358,0.6350,0.4004,0.4461,0.2093,0.9821,0.2687

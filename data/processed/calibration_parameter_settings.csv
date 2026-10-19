@@ -1,0 +1,11 @@
+Parameter,ABC,MDE
+Decision dimension,14,14
+Candidate bounds,"[0.1, 10.0]","[0.1, 10.0]"
+Population structure,30 colonies: 15 employed bees and 15 onlookers,90 main pool; 30-member sampled sub-population
+Iterations,250,250
+Independent runs,30,30
+Fitness function,Mean absolute log-ratio error,Mean absolute log-ratio error
+Search operator,Single-component employed/onlooker perturbation,Partial-elitist differential perturbation
+Scale or crossover control,"phi sampled from U(-1, 1)",Internally generated stochastic scale and parameter-free mask
+Replacement,Greedy if fitness improves,Greedy if fitness improves
+Additional setting,Scout limit = 50,Diversity noise updated after each iteration

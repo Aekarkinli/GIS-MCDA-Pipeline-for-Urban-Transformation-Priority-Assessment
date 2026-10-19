@@ -1,0 +1,15 @@
+Main criterion,Original sub-criteria,Retained sub-criteria,Representative variables,Source,Period,Format/geometry,GIS or data operation,Benefit count,Cost count,Availability
+Physical Characteristics,17,14,"Building class, age, depreciation, wall/building area, land value, floor count, land use",Esenler Municipality (Eskon summary tables),Project period,Tabular xlsx + parcel/building vector,Attribute integration and parcel/building linkage,1,16,Restricted
+Accessibility to Urban Functions,203,203,"Proximity to education, health, religious, administrative, fire, sports, socio-cultural, industrial, commercial, parking, cemetery, residential, green areas",OpenStreetMap; Istanbul open data,Project period,Vector points/polygons,Euclidean and buffer proximity surfaces,0,203,Public (derived)
+"Transportation, Communication and Integration",38,38,"Main/secondary/tertiary roads, bus terminal, rail, IETT stops, pedestrian and cycling networks",Esenler Municipality; OSM,Project period,Network dataset,Network distance and service-area analysis,14,24,Public/restricted
+Economic Characteristics,8,3,"Land appraisal unit cost, construction unit cost, construction cost index, land market value, credit interest, housing prices, price index, inflation expectation",CBRT EVDS; Esenler Municipality,2024-2025,Tabular,Time-series harmonisation and index integration,0,8,Public/restricted
+Environmental Characteristics,14,12,"Environmental-visual values, landscape, visual permeability, light, noise, ecological corridor",OSM; ground survey,Project period,Vector and raster,Proximity/buffer/visibility analysis,6,8,Public (derived)
+Climatic Conditions,12,8,"Air quality (CO, NO, NO2, NOx, O3, PM10, PM2.5, SO2), temperature, pressure, humidity, precipitation",Ministry of Environment and Climate Change,Project period,Raster,IDW interpolation and temporal aggregation,7,5,Public
+Geological Infrastructure,2,1,"North Anatolian Fault proximity, lithological structure",Institutional geological layers,Project period,Vector and raster,Overlay and distance to fault,0,2,Public
+Geomorphological Characteristics,3,3,"Slope, aspect, elevation",Digital elevation model,Project period,Raster,Terrain analysis,1,2,Public
+Socio-Demographic Characteristics,3,1,"Population density, household density, socio-cultural facility",National statistics; municipality,Project period,Tabular and vector,Unit-level assignment,0,3,Public/restricted
+Protected Area Functions,4,0,"Agricultural land, natural/urban/archaeological conservation sites",Institutional planning layers,Project period,Vector,Overlay,0,4,Public
+Energy Management,4,1,"Wind corridors, insolation, heat, solar potential",Meteorological and institutional layers,Project period,Raster,Interpolation and overlay,1,3,Public
+Waste Management and Recycling,1,0,"Waste conversion, industrial and domestic waste",Institutional layers,Project period,Vector/tabular,Overlay,0,1,Public
+Disaster Management,1,0,Flood-risk maps,Institutional hazard layers,Project period,Raster,Overlay,0,1,Public
+Sustainable Living,1,0,Zero poverty,Institutional/policy layer,Project period,Tabular,Unit-level assignment,1,0,Public

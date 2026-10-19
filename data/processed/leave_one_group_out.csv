@@ -1,0 +1,11 @@
+Omitted criterion,Spearman vs base,Kendall vs base,Mean rank shift,Max rank shift,Mean score change,Max score change,Top-10 overlap
+"Transportation, Communication and Integration",1.0000,1.0000,0.00,0,0.000033,0.000049,10
+Accessibility to Urban Functions,1.0000,1.0000,0.00,0,0.000012,0.000022,10
+Physical Characteristics,0.8481,0.7680,4.26,39,0.013765,0.113605,8
+Environmental Characteristics,0.9633,0.9050,2.44,14,0.006046,0.053936,9
+Economic Characteristics,0.9457,0.8407,3.41,14,0.015853,0.043776,9
+Socio-Demographic Characteristics,0.5385,0.4410,11.78,41,0.077816,0.156283,4
+Geological Infrastructure,1.0000,1.0000,0.00,0,0.000000,0.000000,10
+Geomorphological Characteristics,0.9962,0.9720,0.67,5,0.001000,0.002431,10
+Energy Management,0.9460,0.8686,2.78,29,0.200318,0.278438,10
+Climatic Conditions,1.0000,1.0000,0.00,0,0.000199,0.000398,10

@@ -1,66 +1,57 @@
-# Data folder
+# Input data
 
-This folder is the working directory for all raw inputs and computed outputs.
+The pipeline reads its inputs from `data/raw/`. These files are **not distributed**
+with the repository: the decision matrix contains building- and parcel-level
+attributes linked to individual property records from official municipal and
+institutional sources. They are available from the corresponding author
+(akarkinli@ohu.edu.tr) upon reasonable request, as stated in the Data Availability
+Statement of the article (Land 2026, 15, 1445, https://doi.org/10.3390/land15081445).
 
-## Expected input files
+## Required files
 
-Place the following two files here before running the analysis:
+### `data/raw/Donusum_Oncesi_Veri.mat` (MATLAB v5)
 
-### `decision_matrix.mat`
+| Variable | Shape | Content |
+|---|---|---|
+| `Ulasim_Haberlesme_ve_Entegrasyon` | 54 × 38 | Transportation, Communication and Integration |
+| `Afet_Yonetimi` | 54 × 1 | Disaster Management |
+| `Kent_Fonksiyonlarina_Erisim` | 54 × 203 | Accessibility to Urban Functions |
+| `Fiziksel_Ozellikler` | 54 × 17 | Physical Characteristics |
+| `Cevresel_Analiz` | 54 × 14 | Environmental Characteristics |
+| `Surdurulebilir_Yasam` | 54 × 1 | Sustainable Living |
+| `Ekonomik_Analiz` | 54 × 8 | Economic Characteristics |
+| `Sosyo_Demografik_Ozellikler` | 54 × 3 | Socio-Demographic Characteristics |
+| `Korunacak_Alan_Fonksiyonlari` | 54 × 4 | Protected Area Functions |
+| `Jeolojik_Altyapi` | 54 × 2 | Geological Infrastructure |
+| `Jeomorfoloji` | 54 × 3 | Geomorphological Characteristics |
+| `Atik_Yonetimi_ve_Geri_Donusum` | 54 × 1 | Waste Management and Recycling |
+| `Enerji_Yonetimi` | 54 × 4 | Energy Management |
+| `Iklimsel_Kosullar` | 54 × 12 | Climatic Conditions |
+| `kriter_yonu` | 1 × 311 | Criterion direction per sub-criterion (1 = benefit, 0 = cost), in the column order above |
 
-A MATLAB-format (`.mat`) file containing the GIS-derived decision matrix.
-The file must include:
+Rows are the 54 independent property units; the 14 group blocks concatenated in the
+order above give the 311 sub-criteria.
 
-- One named variable per criterion group, with keys matching the `GROUPS`
-  registry in `analysis_core.py` (e.g. `Ulasim_Haberlesme_ve_Entegrasyon`,
-  `Kent_Fonksiyonlarina_Erisim`, …).  Each variable is a
-  `(n_alternatives, n_subcriteria)` numeric matrix.
+### `data/raw/ahp_PID1_Robust_raw_arrays.npz` (NumPy)
 
-- A `criterion_direction` variable: a `(1, total_subcriteria)` row vector
-  with `+1` for benefit criteria (higher is better) and `-1` for cost
-  criteria (lower is better).  The length must equal the sum of all
-  sub-criterion columns across all groups.
+| Key | Shape | Content |
+|---|---|---|
+| `matrix` | 14 × 14 | Consensus AHP pairwise comparison matrix |
+| `criteria` | 14 | Main-criterion names (Turkish; mapped by `NPZ_TO_MANUSCRIPT`) |
+| `w_cl` | 14 | Classical AHP eigenvector weights |
+| `abc_all_weights` | 30 × 14 | ABC weight vectors (30 independent runs) |
+| `mde_all_weights` | 30 × 14 | MDE weight vectors (30 independent runs) |
+| `best_abc_run_conv`, `best_mde_run_conv` | 250 | Best-run convergence curves |
+| `run_data` | 30 | Structured array: `Run_ID`, `ABC_Fitness`, `MDE_Fitness`, `ABC_Time`, `MDE_Time`, `ABC_Corr`, `MDE_Corr` |
 
-### `ahp_weights.npz`
+### `data/raw/RW1_*.xlsx` (optional)
 
-A NumPy `.npz` archive produced by the AHP solver and metaheuristic
-calibrators.  Expected keys:
+Spreadsheet with sub-criterion topic names (row 5) and codes (row 7). Used only for
+labels; the pipeline falls back to generic labels when it is absent.
 
-| Key | Shape | Description |
-|-----|-------|-------------|
-| `matrix` | `(n_criteria, n_criteria)` | Consensus pairwise comparison matrix |
-| `criteria` | `(n_criteria,)` | Criterion label strings (matching `NPZ_TO_MANUSCRIPT` in `analysis_core.py`) |
-| `w_cl` | `(n_criteria,)` | Classical AHP eigenvector weights |
-| `abc_all_weights` | `(n_runs, n_criteria)` | ABC weight ensemble |
-| `mde_all_weights` | `(n_runs, n_criteria)` | MDE weight ensemble |
-| `run_data` | structured array | Must contain `ABC_Fitness` and `MDE_Fitness` sub-fields |
+## Outputs
 
-## Data availability
-
-The raw decision matrix for the published case study contains building- and
-parcel-level attributes linked to individual property records.  These data
-are restricted by municipal data-sharing constraints and **cannot be
-redistributed publicly**.
-
-The de-identified processed outputs (TOPSIS scores, weight vectors, and
-summary statistics) are available from the corresponding author upon
-reasonable request.
-
-For the AHP pairwise matrix and aggregate-level results, see the tables in
-the companion manuscript and its supplementary materials.
-
-## Output sub-folder
-
-`processed/` is created automatically when the pipeline runs and contains:
-
-- `raw_file_manifest.csv` — SHA-256 checksums of all input files
-- `active_criterion_screening.csv` — variable screening results
-- `redundancy_summary.csv` — PCA / correlation diagnostics
-- `active_topsis_scores.csv` — TOPSIS scores and ranks for all weighting schemes
-- `topsis_benchmark_summary.csv` — benchmark method comparison
-- `reduced_model_robustness.csv` — group-composite and cluster robustness tests
-- `single_variable_cap_sensitivity.csv` — single-indicator cap sensitivity
-- `monte_carlo_rank_stability.csv` — Monte Carlo summary (all sigma levels)
-- `monte_carlo_unit_stability.csv` — per-unit rank intervals at reference sigma
-- `bwm_comparison.csv` — BWM vs AHP comparison metrics
-- `bwm_weights.csv` — LLSM and BWM weight vectors side by side
+`data/processed/` holds the CSV results written by the pipeline. Three files that
+reproduce unit-level raw inputs (`active_decision_matrix.csv`,
+`consensus_ahp_matrix.csv`, `raw_file_manifest.csv`) are generated locally but are
+excluded from version control.

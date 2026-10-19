@@ -1,0 +1,11 @@
+Method,Largest group,Largest share,Second group,Second share,Effective groups
+AHP,Transportation,0.189,Accessibility,0.159,8.07
+LLSM,Transportation,0.194,Accessibility,0.158,8.07
+LAD-LP,Transportation,0.179,Physical,0.174,8.07
+ABC,Transportation,0.179,Physical,0.174,8.08
+MDE,Transportation,0.175,Physical,0.173,8.12
+Equal main,Physical,0.100,Geological,0.100,10.00
+Count-adjusted AHP,Accessibility,0.735,Transportation,0.163,1.75
+Equal subcriteria,Accessibility,0.715,Transportation,0.134,1.87
+Entropy,Accessibility,0.738,Transportation,0.111,1.78
+CRITIC,Accessibility,0.721,Transportation,0.131,1.84

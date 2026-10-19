@@ -1,0 +1,19 @@
+Method,Pair,Observed log ratio,Fitted log ratio,Residual,Abs residual
+AHP,Physical Characteristics / Environmental Characteristics,-0.5824,0.2616,-0.8440,0.8440
+AHP,Climatic Conditions / Sustainable Living,-0.0932,-0.9334,0.8401,0.8401
+AHP,Environmental Characteristics / Socio-Demographic Characteristics,-0.4883,0.2845,-0.7728,0.7728
+AHP,Physical Characteristics / Geomorphological Characteristics,1.6436,0.8833,0.7604,0.7604
+AHP,Accessibility to Urban Functions / Sustainable Living,1.1274,0.4417,0.6858,0.6858
+AHP,Geomorphological Characteristics / Socio-Demographic Characteristics,0.3009,-0.3372,0.6381,0.6381
+LAD-LP,Physical Characteristics / Environmental Characteristics,-0.5824,0.4784,-1.0608,1.0608
+LAD-LP,Climatic Conditions / Sustainable Living,-0.0932,-1.1081,1.0148,1.0148
+LAD-LP,Physical Characteristics / Protected Area Functions,0.0374,0.9112,-0.8738,0.8738
+LAD-LP,"Physical Characteristics / Transportation, Communication and Integration",-0.8360,-0.0293,-0.8067,0.8067
+LAD-LP,Accessibility to Urban Functions / Sustainable Living,1.1274,0.3297,0.7977,0.7977
+LAD-LP,Environmental Characteristics / Socio-Demographic Characteristics,-0.4883,0.2176,-0.7058,0.7058
+MDE best,Physical Characteristics / Environmental Characteristics,-0.5824,0.4909,-1.0734,1.0734
+MDE best,Climatic Conditions / Sustainable Living,-0.0932,-1.1031,1.0099,1.0099
+MDE best,Physical Characteristics / Protected Area Functions,0.0374,0.9169,-0.8796,0.8796
+MDE best,"Physical Characteristics / Transportation, Communication and Integration",-0.8360,-0.0164,-0.8196,0.8196
+MDE best,Accessibility to Urban Functions / Sustainable Living,1.1274,0.3401,0.7873,0.7873
+MDE best,Environmental Characteristics / Socio-Demographic Characteristics,-0.4883,0.2192,-0.7075,0.7075

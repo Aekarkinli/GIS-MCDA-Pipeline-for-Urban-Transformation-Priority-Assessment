@@ -1,0 +1,20 @@
+\begin{table}[H]
+\caption{Monte Carlo robustness of the screened AHP-TOPSIS ranking under lognormal perturbation of the consensus pairwise judgments. Each row aggregates 3000 perturbed matrices; $\sigma$ is the standard deviation of the multiplicative judgment noise on the natural-log scale.}
+\label{tab:monte_carlo}
+\centering
+\footnotesize
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+$\sigma$ & Mean $\rho$ & Top-5 kept & Top-10 kept & P(top-5 exact) \\
+\midrule
+0.00 & 1.0000 & 5.00 & 10.00 & 1.000 \\
+0.10 & 0.9957 & 4.99 & 9.93 & 0.985 \\
+0.20 & 0.9868 & 4.86 & 9.79 & 0.857 \\
+0.30 & 0.9760 & 4.76 & 9.70 & 0.760 \\
+0.40 & 0.9649 & 4.69 & 9.62 & 0.705 \\
+0.50 & 0.9544 & 4.61 & 9.54 & 0.651 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

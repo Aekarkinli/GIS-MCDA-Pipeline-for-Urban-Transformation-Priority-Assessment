@@ -1,0 +1,19 @@
+\begin{table}[H]
+\caption{Deterministic and evolutionary weight-calibration baselines.}
+\label{tab:calibration_baselines}
+\centering
+\footnotesize
+\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Weight calibration & Mean $|r|$ & Mean $r^2$ & $\rho$ & Top-10 overlap \\
+\midrule
+AHP eigenvector & 0.282451 & 0.122395 & 1.0000 & 10 \\
+LLSM geometric mean & 0.280452 & 0.121218 & 0.9927 & 10 \\
+LAD-LP deterministic L1 & 0.266387 & 0.137441 & 0.9753 & 10 \\
+ABC best run & 0.266800 & 0.135454 & 0.9726 & 10 \\
+MDE best run & 0.266761 & 0.137469 & 0.9735 & 10 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

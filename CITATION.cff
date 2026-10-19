@@ -1,0 +1,71 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code, please cite the published article listed under
+  "preferred-citation".
+title: "GIS-MCDA Pipeline for Urban Transformation Priority Assessment"
+type: software
+license: MIT
+repository-code: "https://github.com/Aekarkinli/GIS-MCDA-Pipeline-for-Urban-Transformation-Priority-Assessment"
+url: "https://doi.org/10.3390/land15081445"
+version: "1.0.0"
+date-released: "2026-08-11"
+keywords:
+  - GIS-MCDA
+  - urban transformation
+  - pre-transformation valuation
+  - variable screening
+  - rank stability
+  - AHP
+  - TOPSIS
+  - Best-Worst Method
+  - Monte Carlo
+  - Istanbul
+authors: &authors
+  - family-names: "Öztan"
+    given-names: "Özge"
+    orcid: "https://orcid.org/0000-0002-4749-3805"
+    affiliation: "Niğde Ömer Halisdemir University"
+  - family-names: "Bozdağ"
+    given-names: "Aslı"
+    orcid: "https://orcid.org/0000-0003-2178-6527"
+    affiliation: "Niğde Ömer Halisdemir University"
+  - family-names: "Karkınlı"
+    given-names: "Ahmet Emin"
+    orcid: "https://orcid.org/0000-0001-7216-6251"
+    affiliation: "Niğde Ömer Halisdemir University"
+    email: "akarkinli@ohu.edu.tr"
+  - family-names: "Hüsrevoğlu"
+    given-names: "Mustafa"
+    orcid: "https://orcid.org/0000-0003-1324-9617"
+    affiliation: "Niğde Ömer Halisdemir University"
+  - family-names: "Eren"
+    given-names: "Fatih"
+    orcid: "https://orcid.org/0000-0001-7420-3538"
+    affiliation: "Istanbul Technical University"
+  - family-names: "Yomralıoğlu"
+    given-names: "Tahsin"
+    orcid: "https://orcid.org/0000-0002-8532-747X"
+    affiliation: "Istanbul Technical University"
+  - family-names: "Kuçak"
+    given-names: "Ramazan Alper"
+    orcid: "https://orcid.org/0000-0002-1128-1552"
+    affiliation: "Istanbul Technical University"
+  - family-names: "Ünal"
+    given-names: "Zeynep"
+    orcid: "https://orcid.org/0000-0002-9954-1151"
+    affiliation: "Niğde Ömer Halisdemir University"
+preferred-citation:
+  type: article
+  title: "Variable Screening and Rank-Stability Diagnostics for GIS-Based Pre-Transformation Valuation Support in an Istanbul Urban Renewal Area"
+  authors: *authors
+  journal: "Land"
+  publisher:
+    name: "MDPI"
+  year: 2026
+  month: 8
+  volume: 15
+  issue: 8
+  start: 1445
+  doi: "10.3390/land15081445"
+  url: "https://doi.org/10.3390/land15081445"
+  issn: "2073-445X"

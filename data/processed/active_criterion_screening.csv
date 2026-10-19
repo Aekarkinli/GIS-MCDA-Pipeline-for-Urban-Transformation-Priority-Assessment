@@ -1,0 +1,15 @@
+Criterion,Original sub-criteria,Constant sub-criteria,Active sub-criteria,Status,Retained AHP weight
+"Transportation, Communication and Integration",38,0,38,retained,0.1890
+Disaster Management,1,1,0,excluded,0.0000
+Accessibility to Urban Functions,203,0,203,retained,0.1591
+Physical Characteristics,17,3,14,retained,0.1506
+Environmental Characteristics,14,2,12,retained,0.1160
+Sustainable Living,1,1,0,excluded,0.0000
+Economic Characteristics,8,5,3,retained,0.0873
+Socio-Demographic Characteristics,3,2,1,retained,0.0873
+Protected Area Functions,4,4,0,excluded,0.0000
+Geological Infrastructure,2,1,1,retained,0.0636
+Geomorphological Characteristics,3,0,3,retained,0.0623
+Waste Management and Recycling,1,1,0,excluded,0.0000
+Energy Management,4,3,1,retained,0.0447
+Climatic Conditions,12,4,8,retained,0.0402

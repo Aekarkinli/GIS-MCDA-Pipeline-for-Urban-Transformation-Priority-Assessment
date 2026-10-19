@@ -1,0 +1,12 @@
+Computational environment
+Python script: analysis_core.py
+NumPy: 2.4.6
+SciPy: 1.16.3
+Matplotlib: 3.10.9
+
+Important design choices
+TOPSIS was recomputed after removing constant sub-criteria.
+Main-criterion weights assigned to excluded groups were removed and the remaining main weights were renormalized.
+Within each retained main criterion, the main weight was distributed equally across retained sub-criteria in the base model.
+Entropy and CRITIC were computed on benefit-cost adjusted min-max normalized retained sub-criteria.
+Additional robustness checks include count-adjusted AHP allocation, correlation-cluster composites, single-variable caps, min-max TOPSIS, and SAW.

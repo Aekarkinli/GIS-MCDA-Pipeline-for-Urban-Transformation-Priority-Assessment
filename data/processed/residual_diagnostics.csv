@@ -1,0 +1,4 @@
+Method,Mean abs residual,Median abs residual,Q75 abs residual,Max abs residual,RMSE
+AHP,0.282451,0.252045,0.394449,0.843969,0.349851
+ABC best,0.266800,0.193324,0.447612,1.058688,0.368041
+MDE best,0.266761,0.178793,0.444741,1.073359,0.370768

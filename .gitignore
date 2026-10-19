@@ -1,0 +1,21 @@
+# Restricted input data (not redistributable; see data/README.md)
+data/raw/*
+!data/raw/.gitkeep
+
+# Unit-level / restricted intermediate outputs written by the pipeline
+data/processed/active_decision_matrix.csv
+data/processed/consensus_ahp_matrix.csv
+data/processed/raw_file_manifest.csv
+
+# Run-specific files
+logs/
+figures/workflow_schematic_auto.*
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
